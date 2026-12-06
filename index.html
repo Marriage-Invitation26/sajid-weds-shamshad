@@ -1,257 +1,462 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f7f2e9">
-  <title>Shaik Sajid &amp; Shamshad Begum | Wedding Invitation</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #263d35;
-      --green: #355b4b;
-      --gold: #b18b52;
-      --cream: #f7f2e9;
-      --paper: #fffdf8;
-      --muted: #746f62;
-    }
-
-    * { box-sizing: border-box; }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--cream);
-      font-family: Georgia, "Times New Roman", serif;
-    }
-
-    .hero {
-      min-height: 100vh;
-      display: grid;
-      place-items: center;
-      padding: 48px 20px;
-      text-align: center;
-      background:
-        radial-gradient(ellipse at 8% 16%, #dce5d8 0, transparent 30%),
-        radial-gradient(ellipse at 92% 84%, #e8dcc5 0, transparent 34%),
-        var(--cream);
-    }
-
-    .hero-card {
-      width: min(100%, 760px);
-      padding: clamp(42px, 9vw, 88px) clamp(24px, 9vw, 82px);
-      background: var(--paper);
-      border: 1px solid #d6c49f;
-      outline: 1px solid #d6c49f;
-      outline-offset: 7px;
-      box-shadow: 0 22px 65px #343b2b18;
-    }
-
-    .eyebrow {
-      color: var(--gold);
-      font-size: 11px;
-      letter-spacing: 4px;
-      line-height: 1.8;
-      text-transform: uppercase;
-    }
-
-    .ornament {
-      margin: 20px 0;
-      color: var(--green);
-      font-size: 24px;
-      letter-spacing: 12px;
-    }
-
-    h1 {
-      margin: 25px 0;
-      color: var(--green);
-      font-size: clamp(40px, 9vw, 76px);
-      font-weight: normal;
-      line-height: 1.06;
-    }
-
-    .ampersand {
-      display: block;
-      margin: 8px 0;
-      color: var(--gold);
-      font-size: .55em;
-      font-style: italic;
-    }
-
-    .intro {
-      max-width: 470px;
-      margin: 24px auto 0;
-      color: var(--muted);
-      font-size: 17px;
-      line-height: 1.8;
-    }
-
-    .date-line {
-      margin-top: 30px;
-      color: var(--green);
-      font-size: clamp(17px, 4vw, 22px);
-      letter-spacing: 2px;
-    }
-
-    .scroll-cue {
-      margin-top: 40px;
-      color: var(--muted);
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-decoration: none;
-      text-transform: uppercase;
-    }
-
-    section { padding: 80px 20px; }
-
-    .section-inner {
-      width: min(100%, 800px);
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    h2 {
-      margin: 12px 0 34px;
-      color: var(--green);
-      font-size: clamp(32px, 6vw, 48px);
-      font-weight: normal;
-    }
-
-    .details {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      border-top: 1px solid #d8cbb1;
-      border-bottom: 1px solid #d8cbb1;
-    }
-
-    .detail {
-      padding: 28px 18px;
-    }
-
-    .detail + .detail { border-left: 1px solid #d8cbb1; }
-
-    .detail-label {
-      display: block;
-      margin-bottom: 10px;
-      color: var(--gold);
-      font-size: 11px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-    }
-
-    .detail-value {
-      color: var(--ink);
-      font-size: 19px;
-      line-height: 1.6;
-    }
-
-    .venue {
-      padding-top: 64px;
-    }
-
-    .venue-card {
-      padding: 32px 22px;
-      background: var(--paper);
-      border: 1px solid #e1d7c4;
-    }
-
-    .venue-card p {
-      margin: 8px 0 22px;
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 13px 22px;
-      color: white;
-      background: var(--green);
-      border: 1px solid var(--green);
-      font-family: Arial, sans-serif;
-      font-size: 12px;
-      letter-spacing: 1px;
-      text-decoration: none;
-      text-transform: uppercase;
-      transition: background .2s ease, color .2s ease;
-    }
-
-    .button:hover {
-      color: var(--green);
-      background: transparent;
-    }
-
-    footer {
-      padding: 38px 20px;
-      color: var(--muted);
-      text-align: center;
-      background: #eee7d9;
-      font-size: 14px;
-      font-style: italic;
-    }
-
-    @media (max-width: 520px) {
-      .hero-card { outline-offset: 4px; }
-      .eyebrow { letter-spacing: 2.5px; }
-      section { padding: 64px 20px; }
-      .details { grid-template-columns: 1fr; }
-      .detail + .detail {
-        border-top: 1px solid #d8cbb1;
-        border-left: 0;
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14271f" />
+    <meta
+      name="description"
+      content="Join us in celebrating the wedding of Shaik Sajid and Shamshad Begum on 14 February 2027."
+    />
+    <title>Shaik Sajid &amp; Shamshad Begum | Wedding Invitation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --forest: #1f3d30;
+        --forest-deep: #14271f;
+        --forest-ink: #0c1712;
+        --emerald: #315a45;
+        --gold: #d4af62;
+        --gold-light: #f2dfa9;
+        --ivory: #fcf9f1;
+        --ivory-deep: #f1eadb;
+        --text: #26372e;
+        --muted: #68756c;
+        --foil: linear-gradient(110deg, #a67c1f, #f6e3a1 24%, #d4af37 48%, #fff3c4 58%, #b8862b 78%, #f6e3a1);
       }
-    }
-  </style>
-</head>
-<body>
-  <header class="hero">
-    <div class="hero-card">
-      <div class="eyebrow">With hearts full of gratitude</div>
-      <div class="ornament" aria-hidden="true">❦ ✧ ❦</div>
-      <div class="eyebrow">You are cordially invited</div>
-      <p class="intro">Together with their families,</p>
-      <h1>
-        Shaik Sajid
-        <span class="ampersand">&amp;</span>
-        Shamshad Begum
-      </h1>
-      <p class="intro">joyfully invite you to celebrate their wedding.</p>
-      <div class="date-line"><time datetime="2027-02-14">14 February 2027</time></div>
-      <a class="scroll-cue" href="#celebration">Join us in celebration ↓</a>
-    </div>
-  </header>
 
-  <main>
-    <section id="celebration">
-      <div class="section-inner">
-        <div class="eyebrow">The celebration</div>
-        <h2>Mark Your Calendar</h2>
-        <div class="details">
-          <div class="detail">
-            <span class="detail-label">Date</span>
-            <div class="detail-value"><time datetime="2027-02-14">Sunday, 14 February 2027</time></div>
-          </div>
-          <div class="detail">
-            <span class="detail-label">Time</span>
-            <div class="detail-value">12:55 p.m.</div>
-          </div>
-        </div>
+      * { box-sizing: border-box; }
 
-        <div class="venue">
-          <div class="eyebrow">Find your way</div>
-          <h2>Venue &amp; Directions</h2>
-          <div class="venue-card">
-            <span class="detail-label">Wedding</span>
-            <p>We look forward to celebrating this special day with you.</p>
-            <a class="button" href="https://share.google/kU2q5kUonvRYxQ8E8" target="_blank" rel="noopener noreferrer">View Location</a>
-          </div>
+      html { scroll-behavior: smooth; }
+
+      body {
+        margin: 0;
+        color: var(--text);
+        background: var(--ivory);
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 19px;
+      }
+
+      a { color: inherit; }
+
+      .hero {
+        position: relative;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        overflow: hidden;
+        padding: 72px 22px;
+        text-align: center;
+        color: var(--ivory);
+        background:
+          radial-gradient(ellipse at 50% 0, rgba(212, 175, 98, 0.18), transparent 56%),
+          radial-gradient(ellipse at 50% 100%, rgba(0, 0, 0, 0.3), transparent 58%),
+          linear-gradient(145deg, var(--forest-deep), var(--forest) 54%, var(--forest-ink));
+      }
+
+      .hero::before,
+      .hero::after {
+        position: absolute;
+        inset: 20px;
+        border: 1px solid rgba(212, 175, 98, 0.46);
+        content: "";
+        pointer-events: none;
+      }
+
+      .hero::after {
+        inset: 28px;
+        border-color: rgba(212, 175, 98, 0.18);
+      }
+
+      .hero-ornament {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: min(760px, 100vw);
+        aspect-ratio: 1;
+        color: var(--gold);
+        opacity: 0.13;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+      }
+
+      .hero-card {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 760px);
+        padding: clamp(48px, 9vw, 82px) clamp(26px, 8vw, 78px);
+        border: 1px solid rgba(212, 175, 98, 0.72);
+        outline: 1px solid rgba(212, 175, 98, 0.28);
+        outline-offset: 9px;
+        background: rgba(12, 23, 18, 0.42);
+      }
+
+      .eyebrow,
+      .section-label {
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.64rem;
+        font-weight: 500;
+        letter-spacing: 0.32em;
+        line-height: 1.8;
+        text-transform: uppercase;
+      }
+
+      .eyebrow { color: var(--gold-light); }
+
+      .flower {
+        display: block;
+        width: min(240px, 72%);
+        height: 28px;
+        margin: 21px auto;
+        color: var(--gold);
+      }
+
+      .invitation-line {
+        margin: 0;
+        font-size: 1.2rem;
+        font-style: italic;
+        color: rgba(252, 249, 241, 0.85);
+      }
+
+      h1 {
+        margin: 28px 0 18px;
+        font-family: "Great Vibes", cursive;
+        font-size: clamp(4rem, 11vw, 7rem);
+        font-weight: 400;
+        line-height: 0.95;
+        filter: drop-shadow(0 4px 18px rgba(212, 175, 98, 0.2));
+      }
+
+      .foil {
+        color: var(--gold-light);
+        background: var(--foil);
+        background-size: 200% auto;
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        animation: shimmer 8s linear infinite;
+      }
+
+      @keyframes shimmer {
+        to { background-position: 200% center; }
+      }
+
+      .ampersand {
+        display: block;
+        margin: 9px 0 5px;
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: 0.33em;
+        font-style: italic;
+        letter-spacing: 0.18em;
+      }
+
+      .date-band {
+        display: inline-flex;
+        align-items: center;
+        gap: clamp(12px, 4vw, 24px);
+        margin-top: 21px;
+        color: var(--gold-light);
+        font-family: "Cinzel", Georgia, serif;
+        font-size: clamp(0.9rem, 2.5vw, 1.1rem);
+        letter-spacing: 0.1em;
+      }
+
+      .date-band .day-number {
+        padding: 0 18px;
+        border-right: 1px solid rgba(212, 175, 98, 0.65);
+        border-left: 1px solid rgba(212, 175, 98, 0.65);
+        font-size: 2.6em;
+        line-height: 1;
+      }
+
+      .date-side { display: grid; gap: 5px; }
+
+      .hero-time {
+        margin: 18px 0 0;
+        color: rgba(252, 249, 241, 0.82);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.68rem;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+      }
+
+      .scroll-link {
+        display: inline-block;
+        margin-top: 35px;
+        color: var(--gold-light);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.62rem;
+        letter-spacing: 0.2em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+
+      .scroll-link:hover,
+      .scroll-link:focus-visible { text-decoration: underline; }
+
+      .celebration {
+        position: relative;
+        overflow: hidden;
+        padding: 100px 22px 110px;
+        text-align: center;
+        background:
+          radial-gradient(circle at 8% 12%, rgba(212, 175, 98, 0.13), transparent 30%),
+          radial-gradient(circle at 92% 88%, rgba(49, 90, 69, 0.1), transparent 34%),
+          var(--ivory);
+      }
+
+      .content {
+        position: relative;
+        z-index: 1;
+        width: min(100%, 980px);
+        margin: 0 auto;
+      }
+
+      .section-label { color: #94752f; }
+
+      h2 {
+        margin: 12px 0 0;
+        color: var(--forest);
+        font-family: "Cinzel", Georgia, serif;
+        font-size: clamp(2rem, 5vw, 3.2rem);
+        font-weight: 500;
+        letter-spacing: 0.04em;
+      }
+
+      .details {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        margin-top: 48px;
+        border-top: 1px solid #d6c9aa;
+        border-bottom: 1px solid #d6c9aa;
+      }
+
+      .detail {
+        min-height: 170px;
+        display: grid;
+        align-content: center;
+        gap: 12px;
+        padding: 26px 18px;
+      }
+
+      .detail + .detail { border-left: 1px solid #d6c9aa; }
+
+      .detail-label {
+        color: #94752f;
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.62rem;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+      }
+
+      .detail-value {
+        color: var(--forest);
+        font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+        line-height: 1.45;
+      }
+
+      .venue {
+        width: min(100%, 680px);
+        margin: 56px auto 0;
+        padding: 42px 28px;
+        border: 1px solid #e0d6c2;
+        background: rgba(255, 253, 248, 0.86);
+        box-shadow: 0 22px 55px rgba(31, 61, 48, 0.08);
+      }
+
+      .venue-mark {
+        width: 42px;
+        height: 42px;
+        margin: 0 auto 14px;
+        color: #94752f;
+      }
+
+      .venue h3 {
+        margin: 0;
+        color: var(--forest);
+        font-family: "Cinzel", Georgia, serif;
+        font-size: 1.35rem;
+        font-weight: 500;
+      }
+
+      .venue p {
+        margin: 12px auto 25px;
+        color: var(--muted);
+        font-size: 1.15rem;
+        line-height: 1.6;
+      }
+
+      .button {
+        display: inline-block;
+        padding: 14px 26px;
+        border: 1px solid var(--forest);
+        border-radius: 999px;
+        color: var(--gold-light);
+        background: linear-gradient(135deg, var(--emerald), var(--forest-deep));
+        box-shadow: inset 0 0 0 1px rgba(212, 175, 98, 0.42);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.65rem;
+        font-weight: 500;
+        letter-spacing: 0.16em;
+        text-decoration: none;
+        text-transform: uppercase;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .button:hover,
+      .button:focus-visible {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 24px rgba(31, 61, 48, 0.18), inset 0 0 0 1px rgba(212, 175, 98, 0.55);
+      }
+
+      footer {
+        padding: 34px 20px 38px;
+        border-top: 1px solid rgba(212, 175, 98, 0.32);
+        color: rgba(242, 223, 169, 0.82);
+        background: var(--forest-ink);
+        font-family: "Montserrat", sans-serif;
+        font-size: 0.62rem;
+        letter-spacing: 0.18em;
+        text-align: center;
+        text-transform: uppercase;
+      }
+
+      .footer-names {
+        display: block;
+        margin-bottom: 8px;
+        color: var(--gold);
+        font-family: "Great Vibes", cursive;
+        font-size: 2rem;
+        letter-spacing: 0;
+        text-transform: none;
+      }
+
+      @media (max-width: 640px) {
+        body { font-size: 17px; }
+        .hero { padding: 58px 25px; }
+        .hero::before { inset: 14px; }
+        .hero::after { inset: 21px; }
+        .hero-card { padding: 48px 20px; outline-offset: 5px; }
+        .eyebrow,
+        .section-label { letter-spacing: 0.23em; }
+        .date-band { gap: 12px; }
+        .date-band .day-number { padding: 0 12px; }
+        .celebration { padding: 76px 20px 82px; }
+        .details { grid-template-columns: 1fr; margin-top: 34px; }
+        .detail { min-height: 0; padding: 23px 14px; }
+        .detail + .detail { border-top: 1px solid #d6c9aa; border-left: 0; }
+        .venue { margin-top: 38px; padding: 34px 20px; }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <svg class="hero-ornament" viewBox="0 0 400 400" aria-hidden="true">
+        <g fill="none" stroke="currentColor" stroke-width="1">
+          <circle cx="200" cy="200" r="72" />
+          <circle cx="200" cy="200" r="118" />
+          <circle cx="200" cy="200" r="174" />
+          <circle cx="200" cy="200" r="188" />
+          <path d="M200 25v350M25 200h350M76 76l248 248M324 76 76 324" />
+          <path d="M200 82c35 28 35 62 0 92-35-30-35-64 0-92Zm0 144c35 30 35 64 0 92-35-28-35-62 0-92ZM82 200c28-35 62-35 92 0-30 35-64 35-92 0Zm144 0c30-35 64-35 92 0-28 35-62 35-92 0Z" />
+          <path d="m200 166 10 24 24 10-24 10-10 24-10-24-24-10 24-10 10-24Z" />
+        </g>
+      </svg>
+
+      <div class="hero-card">
+        <div class="eyebrow">With hearts full of gratitude</div>
+        <svg class="flower" viewBox="0 0 260 28" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+            <path d="M2 14h91m74 0h91" />
+            <path d="M93 14c10-13 25-13 37 0-12 13-27 13-37 0Zm74 0c-10-13-25-13-37 0 12 13 27 13 37 0Z" />
+            <path d="m130 2 6 12-6 12-6-12 6-12Z" fill="currentColor" />
+            <circle cx="88" cy="14" r="2" fill="currentColor" />
+            <circle cx="172" cy="14" r="2" fill="currentColor" />
+          </g>
+        </svg>
+        <p class="invitation-line">Together with their families,</p>
+        <h1 class="foil">
+          Shaik Sajid
+          <span class="ampersand">&amp;</span>
+          Shamshad Begum
+        </h1>
+        <p class="invitation-line">joyfully invite you to celebrate their wedding</p>
+        <div class="date-band" aria-label="14 February 2027">
+          <span class="date-side"><span>Sunday</span><span>12:55 p.m.</span></span>
+          <span class="day-number foil">14</span>
+          <span class="date-side"><span>February</span><span>2027</span></span>
         </div>
+        <a class="scroll-link" href="#celebration">Join us in celebration ↓</a>
       </div>
-    </section>
-  </main>
+    </header>
 
-  <footer>
-    Shaik Sajid &amp; Shamshad Begum · Your presence will make our day
-  </footer>
-</body>
+    <main>
+      <section class="celebration" id="celebration">
+        <div class="content">
+          <div class="section-label">A day to remember</div>
+          <h2>Mark Your Calendar</h2>
+          <svg class="flower" viewBox="0 0 260 28" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round">
+              <path d="M2 14h91m74 0h91" />
+              <path d="M93 14c10-13 25-13 37 0-12 13-27 13-37 0Zm74 0c-10-13-25-13-37 0 12 13 27 13 37 0Z" />
+              <path d="m130 2 6 12-6 12-6-12 6-12Z" fill="currentColor" />
+            </g>
+          </svg>
+
+          <div class="details">
+            <div class="detail">
+              <span class="detail-label">Date</span>
+              <time class="detail-value" datetime="2027-02-14">Sunday, 14 February 2027</time>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Time</span>
+              <div class="detail-value">12:55 p.m.</div>
+            </div>
+            <div class="detail">
+              <span class="detail-label">Occasion</span>
+              <div class="detail-value">Wedding Celebration</div>
+            </div>
+          </div>
+
+          <div class="venue">
+            <svg class="venue-mark" viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 43s14-13.2 14-25a14 14 0 1 0-28 0c0 11.8 14 25 14 25Z" fill="none" stroke="currentColor" stroke-width="1.7" />
+              <circle cx="24" cy="18" r="5" fill="none" stroke="currentColor" stroke-width="1.7" />
+            </svg>
+            <div class="section-label">Find your way</div>
+            <h3>Venue &amp; Directions</h3>
+            <p>We look forward to celebrating this special day with you.</p>
+            <a
+              class="button"
+              href="https://share.google/kU2q5kUonvRYxQ8E8"
+              target="_blank"
+              rel="noopener noreferrer"
+            >View Location</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span class="footer-names">Shaik Sajid &amp; Shamshad Begum</span>
+      Your presence will make our day
+    </footer>
+  </body>
 </html>
